@@ -2,6 +2,12 @@
 
 一个可直接部署的静态网站，包含 150 道高等数学选择题。
 
+## 在线访问
+
+https://cyrene11-12.github.io/gaoshu-arena/
+
+GitHub 仓库：https://github.com/Cyrene11-12/gaoshu-arena
+
 ## 功能
 
 - 6 个知识模块：极限、导数与微分、不定积分、定积分、多元函数微分学、无穷级数与微分方程
